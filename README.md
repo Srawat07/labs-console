@@ -14,7 +14,9 @@ The AI step writes a short plain-English status note about the chosen project, f
 
 ## How to use it
 
-The product will live at a public Render link (added here the moment the deploy is live). Until then, or if the deploy ever fails, run it from this repository:
+**Live product: https://labs-console.onrender.com** (a free Render instance, so the first load after a quiet period can take up to a minute to wake).
+
+To run it from this repository instead:
 
 1. Open this folder in a terminal.
 2. `uv sync`
