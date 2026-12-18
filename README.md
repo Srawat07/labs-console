@@ -25,7 +25,7 @@ To run it from this repository instead:
 
 For the founder using it: pick a project from the dropdown. The page shows the money against the budget, every open task and who holds it, the deadlines that collide with a US holiday, and a button that drafts the client status note for you.
 
-Walkthrough video: link will be added when submitted.
+Walkthrough video: [walkthrough video on WebEx](https://babson.webex.com/recordingservice/sites/babson/recording/825c768191954caba7dabc27d1b4cfd8/playback)
 
 ## The person who tried it
 
